@@ -1,0 +1,201 @@
+
+ *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+}
+
+header{
+height: 85px;
+position:fixed;
+width:100%;
+padding:20px 10%;
+background:#373e4e;
+z-index:100;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+position: relative;
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+top: 500px;
+}
+
+nav a:hover{
+color:#a1c8d9;
+}
+button{
+width: 5vw;
+ height: 5vh;
+ background-color: #38bdf8;
+ font-size: large;
+ font-weight: bold;
+ color: whitesmoke;
+ border: 2px solid silver;
+ border-radius: 30px;
+
+}
+
+.logo{
+font-size:30px;
+color:#38bdf8;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:150px 10%;
+min-height:100vh;
+}
+
+.content{
+max-width:600px;
+}
+
+.content h1{
+font-size:30px;
+}
+
+.content h2{
+font-size:60px;
+color:#38bdf8;
+}
+
+.content h3{
+font-size:30px;
+margin:15px 0;
+}
+
+.content p{
+line-height:28px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:14px 35px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:30px;
+
+}
+
+.image img{
+width:380px;
+height:380px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid #38bdf8;
+box-shadow:0 0 35px #6b767b;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:40px;
+}
+
+#about p{
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+.skills{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.skills span{
+background:#1e293b;
+padding:15px 25px;
+border-radius:10px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+transition:.4s;
+}
+
+.card:hover{
+ transform:translateY(-10px); 
+}
+
+.social{
+display:flex;
+justify-content:center;
+gap:30px;
+font-size:35px;
+}
+
+.social i{
+cursor:pointer;
+transition:.3s;
+}
+
+.social i:hover{
+color:#38bdf8;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.image img{
+width:280px;
+height:280px;
+margin-bottom:40px;
+}
+
+.content h2{
+font-size:45px;
+}
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
