@@ -41,12 +41,12 @@ top: 500px;
 }
 
 nav a:hover{
-color:#a1c8d9;
+color:#e15c23;
 }
 button{
-width: 5vw;
+width: 8vw;
  height: 5vh;
- background-color: #38bdf8;
+ background-color: #f87538;
  font-size: large;
  font-weight: bold;
  color: whitesmoke;
@@ -57,7 +57,7 @@ width: 5vw;
 
 .logo{
 font-size:30px;
-color:#38bdf8;
+color:#e15c23;
 }
 
 .hero{
@@ -78,7 +78,7 @@ font-size:30px;
 
 .content h2{
 font-size:60px;
-color:#38bdf8;
+color:#e15c23;
 }
 
 .content h3{
@@ -93,7 +93,7 @@ margin-bottom:30px;
 
 .btn{
 padding:14px 35px;
-background:#38bdf8;
+background:#e15c23;
 color:white;
 text-decoration:none;
 border-radius:30px;
@@ -105,8 +105,8 @@ width:380px;
 height:380px;
 object-fit:cover;
 border-radius:50%;
-border:6px solid #38bdf8;
-box-shadow:0 0 35px #6b767b;
+border:6px solid #e15c23;
+box-shadow:0 0 35px #8c979c;
 }
 
 section{
@@ -168,7 +168,7 @@ transition:.3s;
 }
 
 .social i:hover{
-color:#38bdf8;
+color:#e15c23;
 }
 
 @media(max-width:900px){
